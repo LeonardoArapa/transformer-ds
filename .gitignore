@@ -1,0 +1,10 @@
+out/
+*.class
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.venv/
+python/model_out/
+data/processed/*.tsv
+results/java_confusion_matrix.csv

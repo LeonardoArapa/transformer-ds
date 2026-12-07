@@ -1,0 +1,13 @@
+id	texto	real	pred	score
+1	pon una alarma a las siete	0	0	0.97
+2	despiertame mañana a las 6	0	0	0.95
+3	que tiempo hace hoy en arequipa	1	1	0.98
+4	va a llover esta tarde	1	1	0.93
+5	reproduce algo de rock	2	2	0.96
+6	pon musica relajante	2	2	0.91
+7	sube el volumen	3	3	0.99
+8	mas alto por favor	3	3	0.88
+9	ponme la cancion de ayer	2	3	0.52
+10	mañana hara frio	1	1	0.90
+11	programa el despertador	0	2	0.47
+12	aumenta el sonido	3	3	0.94

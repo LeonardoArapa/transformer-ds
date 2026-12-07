@@ -1,0 +1,4 @@
+alarm_set
+weather_query
+play_music
+audio_volume_up
